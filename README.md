@@ -19,23 +19,23 @@ A Go program for controlling and monitoring the VSX-831 via TCP, it is designed 
 
 ## Installation
 ```bash
-    git clone https://github.com/TheTheoM/vsxctl
-    cd vsxctl
-    go mod tidy
+git clone https://github.com/TheTheoM/vsxctl
+cd vsxctl
+go mod tidy
 ```
 
 ## Configuration
 Set receiver IP, port, and WebSocket server URL in main.go:
 ```bash
-    rcvrIP := "192.168.1.77"
-    rcvrPort := 60128
-    wsURL := "ws://127.0.0.1:8080"
+rcvrIP := "192.168.1.77"
+rcvrPort := 60128
+wsURL := "ws://127.0.0.1:8080"
 ```
 
 ## Build & Run
 ```bash
-    go build -o vsxctl
-    ./vsxctl
+go build -o vsxctl
+./vsxctl
 ```
 
 ## Function
